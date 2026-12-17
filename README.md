@@ -26,7 +26,7 @@ I worked through the story in seven notebooks, in order, and I kept each step pl
 6. `notebooks/05_people_and_places.ipynb`. I looked at who lives where: population distribution, aging, regional economies, ethnic composition from the 2020 census, and religion, where three published estimates disagree and I show all three.
 7. `notebooks/06_whats_next.ipynb`. I read the 15th plan (2026 to 2030): what was adopted, its headline targets, where the sources disagree, and what to watch next.
 
-My main sources are World Bank Open Data and China's National Bureau of Statistics, plus the plan documents themselves. The full source list is in `data/raw/PROVENANCE.md`, and `BUILD_REPORT.md` records exactly what I used, what ran, what failed, what I approximated, and what I cut.
+My main sources are World Bank Open Data and China's National Bureau of Statistics, plus the plan documents themselves. The full source list is in [`data/raw/PROVENANCE.md`](data/raw/PROVENANCE.md), and [`BUILD_REPORT.md`](BUILD_REPORT.md) records exactly what I used, what ran, what failed, what I approximated, and what I cut.
 
 ## What I found
 
