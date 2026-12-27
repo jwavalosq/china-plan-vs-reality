@@ -1,6 +1,6 @@
 # China: Plan vs Reality
 
-I started with a simple question. How does a country plan its economy in five year blocks, and does the plan actually work?
+I started with a simple question. How does a country plan its economy in five-year blocks, and does the plan actually work?
 
 I had heard the big claims about China for years. Fast growth. Hundreds of millions lifted out of poverty. A state that sets targets and hits them. I wanted to test those claims myself, with public data I could check, instead of taking anyone's word for it. That is what this project does.
 
